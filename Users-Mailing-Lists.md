@@ -4,3 +4,21 @@ This wiki page provides information for subscribing to the MPAS User's mailing l
 The MPAS-Ocean user's mailing list is hosted at google groups. It can be found [here](https://groups.google.com/forum/?fromgroups#!forum/mpas-ocean-users).
 
 In order to subscribe using the previous website, a google account is required. Google accounts can be created with any email address (they don't need to be google email addresses). However, if you are not interested in creating a google account to subscribe, you can also send an email to mpas-ocean-users+subscribe@googlegroups.com from your email address of choice.
+
+***
+# CESM Related Mailing Lists
+***
+
+## Atmosphere CESM Mailing List
+The mailing list related to MPAS-Atmosphere within the CESM can be found [here](https://groups.google.com/forum/?fromgroups#!forum/mpas-atmosphere-in-cesm).
+
+In order to subscribe using the previous website, a google account is required. Google accounts can be created with any email address (they don't need to be google email addresses). However, if you are not interested in creating a google account to subscribe, you can also send an email to mpas-atmosphere-in-cesm+subscribe@googlegroups.com from your email address of choice.
+
+This is a publicly viewable mailing list, meaning anyone can read any of the messages by visiting the google group page linked in the first paragraph. To post to the mailing list, an email address needs to be subscribed to the mailing list.
+
+## Ocean CESM Mailing List
+The mailing list related to MPAS-Ocean within the CESM can be found [here](https://groups.google.com/forum/?fromgroups#!forum/mpas-ocean-in-cesm).
+
+In order to subscribe using the previous website, a google account is required. Google accounts can be created with any email address (they don't need to be google email addresses). However, if you are not interested in creating a google account to subscribe, you can also send an email to mpas-ocean-in-cesm+subscribe@googlegroups.com from your email address of choice.
+
+This is a publicly viewable mailing list, meaning anyone can read any of the messages by visiting the google group page linked in the first paragraph. To post to the mailing list, an email address needs to be subscribed to the mailing list.
