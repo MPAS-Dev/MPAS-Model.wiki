@@ -3,6 +3,8 @@ This wiki page provides information for subscribing to the MPAS User's mailing l
 ## Atmosphere User's Mailing List
 The MPAS-Atmosphere user's mailing list is hosted at google groups. It can be found [here](https://groups.google.com/forum/?fromgroups#!forum/mpas-atmosphere-users).
 
+In order to subscribe using the previous website, a google account is required. Google accounts can be created with any email address (they don't need to be google email addresses). However, if you are not interested in creating a google account to subscribe, you can also send an email to mpas-atmosphere-users+subscribe@googlegroups.com from your email address of choice.
+
 ## Ocean User's Mailing List
 The MPAS-Ocean user's mailing list is hosted at google groups. It can be found [here](https://groups.google.com/forum/?fromgroups#!forum/mpas-ocean-users).
 
