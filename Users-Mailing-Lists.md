@@ -1,5 +1,8 @@
 This wiki page provides information for subscribing to the MPAS User's mailing lists. Each core maintains it's own mailing list, and users should subscribe to the mailing lists for cores they are interested in. There is no general MPAS mailing list for users.
 
+## Atmosphere User's Mailing List
+The MPAS-Atmosphere user's mailing list is hosted at google groups. It can be found [here](https://groups.google.com/forum/?fromgroups#!forum/mpas-atmosphere-users).
+
 ## Ocean User's Mailing List
 The MPAS-Ocean user's mailing list is hosted at google groups. It can be found [here](https://groups.google.com/forum/?fromgroups#!forum/mpas-ocean-users).
 
