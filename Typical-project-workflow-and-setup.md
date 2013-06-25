@@ -5,28 +5,23 @@ To begin, the image below gives a visual representation of the topography of the
 
 [[images/creatingFeatureBranch.png]]
 
-# Important -- Branching Strategy
-To begin, please review [this document](http://nvie.com/posts/a-successful-git-branching-model/) which describes the high level branching strategy for this repository.
-
-This branching strategy is important, as it will make working in the repositories easier. The reason work is not carried out in master (or in a branch of master) is because master will be tied to the release repository eventually.
-
 # Creating A Fork
-In order to begin a new project, the first step is to create a fork of the main remote MPAS development repository. To create a fork, simply visit the github page for the repository of interest (e.g. [MPAS](https://github.com/MPAS-Dev/MPAS)) and click the fork button in the top right hand part of the web page.
+In order to begin a new project, the first step is to create a fork of the main remote MPAS development repository. To create a fork, simply visit the github page for the repository of interest (e.g. [MPAS-Release](https://github.com/MPAS-Dev/MPAS-Release)) and click the fork button in the top right hand part of the web page.
 
 Pressing the fork button causes github to create a personal copy of the original repository. You gain elevated permissions over the fork, in the sense that you can read, write, and administer this fork. The fork contains all branches that existed in the original repository at the time of creation. It also contains all of the history that was present in the original repository when the fork was created.
 
-If you visit the page for the fork, it will give you the address for the remote repository. For example, my personal fork of the main git@github.com:MPAS-Dev/MPAS.git repository would be git@github.com:douglasjacobsen/MPAS.git.
+If you visit the page for the fork, it will give you the address for the remote repository. For example, my personal fork of the main git@github.com:MPAS-Dev/MPAS-Release.git repository would be git@github.com:douglasjacobsen/MPAS-Release.git.
 
 **Your fork is your main conduit for contributions to the main developer repository.**
 
 # Checking out your fork
-Once you have the fork created, and the address for the specific for (we'll use git@github.com:douglasjacobsen/MPAS.git in this example)
+Once you have the fork created, and the address for the specific for (we'll use git@github.com:douglasjacobsen/MPAS-Release.git in this example)
 
 To being working, you must create a local repository which is a clone of the remote repository. This is done through the following command:
 
-`git clone git@github.com:douglasjacobsen/MPAS.git`
+`git clone git@github.com:douglasjacobsen/MPAS-Release.git`
 
-When this command finishes, a new directory is created called MPAS. This directory is a copy of the remote repository. It contains a single branch, called master. This master branch is (by default) setup to communicate with the remote branch named master that lives in your fork.
+When this command finishes, a new directory is created called MPAS-Release. This directory is a copy of the remote repository. It contains a single branch, called master. This master branch is (by default) setup to communicate with the remote branch named master that lives in your fork.
 
 In addition to a master branch, the `git clone` command sets up an alias named `origin`. `origin` in this case points to the remote repository that you cloned. It is used in several commands as a means of communicated with the remote repository.
 
